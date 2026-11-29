@@ -1,0 +1,13 @@
+[project]
+name = "basic-ai-researcher"
+version = "0.1.0"
+requires-python = ">=3.12"
+dependencies = [
+    "matplotlib>=3.3.0",
+    "numpy>=1.20.0",
+]
+
+[dependency-groups]
+dev = [
+    "ipykernel>=7.4.0",
+]

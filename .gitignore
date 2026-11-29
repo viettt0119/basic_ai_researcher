@@ -1,1 +1,38 @@
+# Môi trường ảo (uv tạo bằng `uv sync`)
+# Lưu ý: KHÔNG ignore uv.lock, pyproject.toml, .python-version — phải commit để khoá phiên bản
 .venv/
+venv/
+env/
+
+# Python cache
+__pycache__/
+*.py[cod]
+*.egg-info/
+build/
+dist/
+
+# Công cụ kiểm tra / test
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+.coverage
+htmlcov/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Biến môi trường / secrets
+.env
+.env.*
+!.env.example
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+Thumbs.db
+desktop.ini
+# File rác khi copy từ Windows sang WSL
+*:Zone.Identifier
